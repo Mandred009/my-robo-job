@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:38:31Z",
+  "generated_at": "2026-11-29T21:00:01Z",
   "jobs": [
     {
       "id": "greenhouse-andurilindustries-5047469007",
@@ -70,80 +70,8 @@
       "category": "manipulation_research",
       "level": "entry",
       "source": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "greenhouse-skildai-careers-4408092008",
-      "company": "Skild AI",
-      "title": "Deep Learning Manipulation Engineer",
-      "location": "San Mateo, Pittsburgh",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4408092008",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "greenhouse-skildai-careers-5435633008",
-      "company": "Skild AI",
-      "title": "Enterprise Account Executive \u2013 Warehouse Robotics (North America)",
-      "location": "San Mateo",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5435633008",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "greenhouse-skildai-careers-5228768008",
-      "company": "Skild AI",
-      "title": "Robotics Application Engineer",
-      "location": "Pittsburgh, San Mateo ",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5228768008",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "greenhouse-skildai-careers-4136372008",
-      "company": "Skild AI",
-      "title": "Robotics Engineer, Manipulation",
-      "location": "San Mateo",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136372008",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "greenhouse-skildai-careers-4136373008",
-      "company": "Skild AI",
-      "title": "Robotics Software Engineer",
-      "location": "San Mateo ",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "greenhouse-skildai-careers-5222931008",
-      "company": "Skild AI",
-      "title": "Senior Robot Infrastructure Engineer",
-      "location": "San Mateo ",
-      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5222931008",
-      "category": "manipulation_research",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-11-21",
-      "first_seen": "2026-11-22"
     }
   ]
 }
