@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-02T11:22:58Z",
+  "generated_at": "2026-12-03T15:20:52Z",
   "jobs": [
+    {
+      "id": "greenhouse-andurilindustries-5313459007",
+      "company": "Anduril Industries",
+      "title": "Growth Operations, Mission Autonomy ",
+      "location": "Washington, District of Columbia, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313459007?gh_jid=5313459007",
+      "category": "defense_public_safety",
+      "level": "unspecified",
+      "source": "greenhouse",
+      "posted_at": "2026-12-02",
+      "first_seen": "2026-12-03"
+    },
     {
       "id": "greenhouse-andurilindustries-5308138007",
       "company": "Anduril Industries",
@@ -12,6 +24,30 @@
       "source": "greenhouse",
       "posted_at": "2026-11-30",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "greenhouse-andurilindustries-5176743007",
+      "company": "Anduril Industries",
+      "title": "Senior Product Sourcing Engineer, Autonomous Airpower",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176743007?gh_jid=5176743007",
+      "category": "defense_public_safety",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-03",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "greenhouse-andurilindustries-5308144007",
+      "company": "Anduril Industries",
+      "title": "Senior Project Controls Manager ",
+      "location": "Boston, Massachusetts, United States; McHenry, Mississippi, United States; Washington, District of Columbia, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308144007?gh_jid=5308144007",
+      "category": "defense_public_safety",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-02",
+      "first_seen": "2026-12-03"
     },
     {
       "id": "greenhouse-andurilindustries-5102918007",
@@ -38,29 +74,17 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "greenhouse-apptronik-6239438004",
-      "company": "Apptronik",
-      "title": "Research Engineer - Dexterous Sim-to-Real",
-      "location": "Austin, TX",
-      "url": "https://boards.greenhouse.io/apptronik/jobs/6239438004?gh_jid=6239438004",
-      "category": "humanoid_legged",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-11-25",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "aggregator-288e39887bb7",
-      "company": "Amazon",
-      "title": "Member of Technical Staff - Frontier AI & Robotics",
-      "location": "United States",
-      "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+      "id": "aggregator-ee25163e7a87",
+      "company": "Monarch Quantum",
+      "title": "Robotics Software Engineer",
+      "location": "San Diego, CA",
+      "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply",
       "category": "manipulation_research",
-      "level": "experienced",
+      "level": "unspecified",
       "source": "aggregator:simplifyjobs-newgrad",
       "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-02",
-      "first_seen": "2026-12-02"
+      "posted_at": "2026-12-03",
+      "first_seen": "2026-12-03"
     },
     {
       "id": "greenhouse-skildai-careers-5434806008",
