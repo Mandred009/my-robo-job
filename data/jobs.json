@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:26:10Z",
+  "generated_at": "2026-12-17T18:06:16Z",
   "jobs": [
     {
       "id": "greenhouse-andurilindustries-5206291007",
@@ -202,7 +202,7 @@
       "category": "defense_public_safety",
       "level": "unspecified",
       "source": "greenhouse",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-16",
       "first_seen": "2026-12-12"
     },
     {
@@ -470,11 +470,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-4961600007",
+      "id": "greenhouse-andurilindustries-4972426007",
       "company": "Anduril Industries",
       "title": "Robotics Engineer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4961600007?gh_jid=4961600007",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4972426007?gh_jid=4972426007",
       "category": "defense_public_safety",
       "level": "unspecified",
       "source": "greenhouse",
@@ -482,11 +482,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-4972426007",
+      "id": "greenhouse-andurilindustries-4961600007",
       "company": "Anduril Industries",
       "title": "Robotics Engineer",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4972426007?gh_jid=4972426007",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4961600007?gh_jid=4961600007",
       "category": "defense_public_safety",
       "level": "unspecified",
       "source": "greenhouse",
@@ -518,11 +518,11 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "greenhouse-andurilindustries-4968127007",
+      "id": "greenhouse-andurilindustries-5078772007",
       "company": "Anduril Industries",
       "title": "Robotics Software Engineer ",
       "location": "Atlanta, Georgia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
       "category": "defense_public_safety",
       "level": "unspecified",
       "source": "greenhouse",
@@ -530,11 +530,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5078772007",
+      "id": "greenhouse-andurilindustries-4968127007",
       "company": "Anduril Industries",
       "title": "Robotics Software Engineer ",
       "location": "Atlanta, Georgia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007",
       "category": "defense_public_safety",
       "level": "unspecified",
       "source": "greenhouse",
@@ -674,11 +674,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5234534007",
+      "id": "greenhouse-andurilindustries-5234542007",
       "company": "Anduril Industries",
       "title": "Senior Controls Engineer, Manufacturing Automation ",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234534007?gh_jid=5234534007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234542007?gh_jid=5234542007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -686,11 +686,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5234542007",
+      "id": "greenhouse-andurilindustries-5234534007",
       "company": "Anduril Industries",
       "title": "Senior Controls Engineer, Manufacturing Automation ",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234542007?gh_jid=5234542007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5234534007?gh_jid=5234534007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -806,11 +806,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5123989007",
+      "id": "greenhouse-andurilindustries-5239414007",
       "company": "Anduril Industries",
       "title": "Senior Mechatronics Engineer",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5123989007?gh_jid=5123989007",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239414007?gh_jid=5239414007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -818,11 +818,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5239414007",
+      "id": "greenhouse-andurilindustries-5123989007",
       "company": "Anduril Industries",
       "title": "Senior Mechatronics Engineer",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239414007?gh_jid=5239414007",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5123989007?gh_jid=5123989007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -878,11 +878,11 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "greenhouse-andurilindustries-5120698007",
+      "id": "greenhouse-andurilindustries-5118036007",
       "company": "Anduril Industries",
       "title": "Senior Motor Controls Engineer",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5120698007?gh_jid=5120698007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118036007?gh_jid=5118036007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -890,11 +890,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5118036007",
+      "id": "greenhouse-andurilindustries-5120698007",
       "company": "Anduril Industries",
       "title": "Senior Motor Controls Engineer",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118036007?gh_jid=5118036007",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5120698007?gh_jid=5120698007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -914,18 +914,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5158219007",
-      "company": "Anduril Industries",
-      "title": "Senior Product Designer, Mission Autonomy",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-      "category": "defense_public_safety",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-11",
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "greenhouse-andurilindustries-5261560007",
       "company": "Anduril Industries",
       "title": "Senior Product Designer, Mission Autonomy",
@@ -938,16 +926,16 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5329257007",
+      "id": "greenhouse-andurilindustries-5158219007",
       "company": "Anduril Industries",
       "title": "Senior Product Designer, Mission Autonomy",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
-      "posted_at": "2026-12-16",
-      "first_seen": "2026-12-16"
+      "posted_at": "2026-12-11",
+      "first_seen": "2026-12-12"
     },
     {
       "id": "greenhouse-andurilindustries-5329256007",
@@ -955,6 +943,18 @@
       "title": "Senior Product Designer, Mission Autonomy",
       "location": "Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+      "category": "defense_public_safety",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "greenhouse-andurilindustries-5329257007",
+      "company": "Anduril Industries",
+      "title": "Senior Product Designer, Mission Autonomy",
+      "location": "Boston, Massachusetts, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1322,11 +1322,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5236498007",
+      "id": "greenhouse-andurilindustries-5213224007",
       "company": "Anduril Industries",
       "title": "Senior Software Engineer, Robotics Tracking and Fusion",
-      "location": "Waltham, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
+      "location": "Washington, District of Columbia, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1334,11 +1334,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5213224007",
+      "id": "greenhouse-andurilindustries-5236498007",
       "company": "Anduril Industries",
       "title": "Senior Software Engineer, Robotics Tracking and Fusion",
-      "location": "Washington, District of Columbia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007",
+      "location": "Waltham, Massachusetts, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1382,6 +1382,18 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "greenhouse-andurilindustries-5215566007",
+      "company": "Anduril Industries",
+      "title": "Senior Technical Program Manager, Release, Mission Autonomy",
+      "location": "Seattle, Washington, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215566007?gh_jid=5215566007",
+      "category": "defense_public_safety",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-11",
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "greenhouse-andurilindustries-5075670007",
       "company": "Anduril Industries",
       "title": "Senior Technical Program Manager, Release, Mission Autonomy",
@@ -1399,18 +1411,6 @@
       "title": "Senior Technical Program Manager, Release, Mission Autonomy",
       "location": "Washington, District of Columbia, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215557007?gh_jid=5215557007",
-      "category": "defense_public_safety",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-11",
-      "first_seen": "2026-12-12"
-    },
-    {
-      "id": "greenhouse-andurilindustries-5215566007",
-      "company": "Anduril Industries",
-      "title": "Senior Technical Program Manager, Release, Mission Autonomy",
-      "location": "Seattle, Washington, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215566007?gh_jid=5215566007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1550,11 +1550,11 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "greenhouse-andurilindustries-4961602007",
+      "id": "greenhouse-andurilindustries-4972429007",
       "company": "Anduril Industries",
       "title": "Staff Robotics Engineer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4961602007?gh_jid=4961602007",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4972429007?gh_jid=4972429007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1562,11 +1562,11 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-4972429007",
+      "id": "greenhouse-andurilindustries-4961602007",
       "company": "Anduril Industries",
       "title": "Staff Robotics Engineer",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4972429007?gh_jid=4972429007",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4961602007?gh_jid=4961602007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -1706,18 +1706,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "id": "greenhouse-andurilindustries-5283858007",
-      "company": "Anduril Industries",
-      "title": "Technical Writer, Autonomous Airpower",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283858007?gh_jid=5283858007",
-      "category": "defense_public_safety",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-12-11",
-      "first_seen": "2026-12-04"
-    },
-    {
       "id": "greenhouse-andurilindustries-5283876007",
       "company": "Anduril Industries",
       "title": "Technical Writer, Autonomous Airpower",
@@ -1728,6 +1716,18 @@
       "source": "greenhouse",
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "greenhouse-andurilindustries-5283858007",
+      "company": "Anduril Industries",
+      "title": "Technical Writer, Autonomous Airpower",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283858007?gh_jid=5283858007",
+      "category": "defense_public_safety",
+      "level": "unspecified",
+      "source": "greenhouse",
+      "posted_at": "2026-12-11",
+      "first_seen": "2026-12-04"
     },
     {
       "id": "greenhouse-andurilindustries-5302709007",
@@ -1790,18 +1790,6 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "greenhouse-apptronik-6266502004",
-      "company": "Apptronik",
-      "title": "Manufacturing Test Engineer - Robotic Hands",
-      "location": "Austin, TX",
-      "url": "https://boards.greenhouse.io/apptronik/jobs/6266502004?gh_jid=6266502004",
-      "category": "humanoid_legged",
-      "level": "unspecified",
-      "source": "greenhouse",
-      "posted_at": "2026-12-09",
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "greenhouse-apptronik-6225394004",
       "company": "Apptronik",
       "title": "Senior Perception Learning Engineer ",
@@ -1826,18 +1814,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "workday-nvidia-/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109",
-      "company": "NVIDIA",
-      "title": "NVIDIA 2027 New College Graduate: Autonomous Vehicles and Robotics - China",
-      "location": "3 Locations",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109",
-      "category": "manipulation_research",
-      "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "aggregator-79c68240fa1c",
       "company": "NVIDIA",
       "title": "Research Scientist New Grad - Autonomous Systems and Physical AI Research",
@@ -1848,30 +1824,6 @@
       "source": "aggregator:simplifyjobs-newgrad",
       "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
       "posted_at": "2026-12-15",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "workday-nvidia-/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473",
-      "company": "NVIDIA",
-      "title": "Research Scientist, Robotics Research -  PhD New College Grad 2026",
-      "location": "US, WA, Seattle",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473",
-      "category": "manipulation_research",
-      "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted 21 Days Ago",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "workday-nvidia-/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
-      "company": "NVIDIA",
-      "title": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
-      "location": "US, WA, Seattle",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
-      "category": "manipulation_research",
-      "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted Today",
       "first_seen": "2026-12-16"
     },
     {
@@ -1886,32 +1838,6 @@
       "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
       "posted_at": "2026-12-10",
       "first_seen": "2026-12-11"
-    },
-    {
-      "id": "aggregator-1441d5f5b305",
-      "company": "Caterpillar",
-      "title": "Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering",
-      "location": "Peoria, IL, Dallas, TX",
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "aggregator:simplifyjobs-newgrad",
-      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-09",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "id": "aggregator-0d0ec58c50b5",
-      "company": "FS Studio",
-      "title": "Robot Teleoperator",
-      "location": "Redmond, WA",
-      "url": "https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "aggregator:simplifyjobs-newgrad",
-      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-09",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "aggregator-67ff06391243",
@@ -1989,6 +1915,18 @@
       "source": "greenhouse",
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "greenhouse-kodiak-4557313009",
+      "company": "Kodiak Robotics",
+      "title": "Senior Autonomy Software Engineer, Mapping",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4557313009",
+      "category": "other",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-17"
     }
   ]
 }
