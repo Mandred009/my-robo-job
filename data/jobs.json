@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:31:33Z",
+  "generated_at": "2026-12-21T21:19:29Z",
   "jobs": [
     {
       "id": "greenhouse-andurilindustries-5270581007",
@@ -86,18 +86,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "greenhouse-andurilindustries-5144384007",
-      "company": "Anduril Industries",
-      "title": "Senior Mechatronics Engineer, Omen",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5144384007?gh_jid=5144384007",
-      "category": "defense_public_safety",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-18",
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "greenhouse-andurilindustries-5329100007",
       "company": "Anduril Industries",
       "title": "Senior Mission Software Engineer, Robotics ",
@@ -110,11 +98,11 @@
       "first_seen": "2026-12-18"
     },
     {
-      "id": "greenhouse-andurilindustries-5329257007",
+      "id": "greenhouse-andurilindustries-5329256007",
       "company": "Anduril Industries",
       "title": "Senior Product Designer, Mission Autonomy",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+      "location": "Seattle, Washington, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -122,11 +110,11 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "greenhouse-andurilindustries-5329256007",
+      "id": "greenhouse-andurilindustries-5329257007",
       "company": "Anduril Industries",
       "title": "Senior Product Designer, Mission Autonomy",
-      "location": "Seattle, Washington, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+      "location": "Boston, Massachusetts, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
@@ -230,6 +218,18 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "greenhouse-apptronik-6303179004",
+      "company": "Apptronik",
+      "title": "Mechanical Engineer - Robot Hand Structures",
+      "location": "Austin, TX",
+      "url": "https://boards.greenhouse.io/apptronik/jobs/6303179004?gh_jid=6303179004",
+      "category": "humanoid_legged",
+      "level": "unspecified",
+      "source": "greenhouse",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
+    {
       "id": "greenhouse-apptronik-6292105004",
       "company": "Apptronik",
       "title": "Staff Mechanical Engineer - Robot Hand Structures Tech Lead",
@@ -255,18 +255,6 @@
       "first_seen": "2026-12-19"
     },
     {
-      "id": "workday-nvidia-/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109",
-      "company": "NVIDIA",
-      "title": "NVIDIA 2027 New College Graduate: Autonomous Vehicles and Robotics - China",
-      "location": "3 Locations",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109",
-      "category": "manipulation_research",
-      "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "first_seen": "2026-12-19"
-    },
-    {
       "id": "aggregator-79c68240fa1c",
       "company": "NVIDIA",
       "title": "Research Scientist New Grad - Autonomous Systems and Physical AI Research",
@@ -280,28 +268,30 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "workday-nvidia-/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473",
-      "company": "NVIDIA",
-      "title": "Research Scientist, Robotics Research -  PhD New College Grad 2026",
-      "location": "US, WA, Seattle",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473",
+      "id": "aggregator-745773bc0389",
+      "company": "Tutor Intelligence",
+      "title": "Electrical Engineer \u2013 Early Career - Robotics",
+      "location": "Watertown, MA",
+      "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true",
       "category": "manipulation_research",
       "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted 25 Days Ago",
-      "first_seen": "2026-12-19"
+      "source": "aggregator:simplifyjobs-newgrad",
+      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
+      "posted_at": "2026-12-20",
+      "first_seen": "2026-12-21"
     },
     {
-      "id": "workday-nvidia-/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
-      "company": "NVIDIA",
-      "title": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
-      "location": "US, WA, Seattle",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "id": "aggregator-625c55b2f551",
+      "company": "Eversource Energy",
+      "title": "Associate Analyst - Project Controls, Risk Management",
+      "location": "Hooksett, NH",
+      "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010",
       "category": "manipulation_research",
-      "level": "entry",
-      "source": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "first_seen": "2026-12-19"
+      "level": "unspecified",
+      "source": "aggregator:simplifyjobs-newgrad",
+      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "aggregator-67ff06391243",
@@ -341,19 +331,6 @@
       "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "aggregator-15673f38e238",
-      "company": "Persona AI",
-      "title": "Engineer 1 - Perception",
-      "location": "Houston, TX",
-      "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "aggregator:simplifyjobs-newgrad",
-      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-13",
-      "first_seen": "2026-12-14"
     },
     {
       "id": "aggregator-743a837303f2",
