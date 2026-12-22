@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:19:29Z",
+  "generated_at": "2026-12-22T19:41:10Z",
   "jobs": [
-    {
-      "id": "greenhouse-andurilindustries-5270581007",
-      "company": "Anduril Industries",
-      "title": "Deputy Head of Production, Autonomous Airpower",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270581007?gh_jid=5270581007",
-      "category": "defense_public_safety",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-14",
-      "first_seen": "2026-12-15"
-    },
     {
       "id": "greenhouse-andurilindustries-5186566007",
       "company": "Anduril Industries",
@@ -98,18 +86,6 @@
       "first_seen": "2026-12-18"
     },
     {
-      "id": "greenhouse-andurilindustries-5329256007",
-      "company": "Anduril Industries",
-      "title": "Senior Product Designer, Mission Autonomy",
-      "location": "Seattle, Washington, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
-      "category": "defense_public_safety",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-16",
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "greenhouse-andurilindustries-5329257007",
       "company": "Anduril Industries",
       "title": "Senior Product Designer, Mission Autonomy",
@@ -122,16 +98,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "greenhouse-andurilindustries-5308144007",
+      "id": "greenhouse-andurilindustries-5329256007",
       "company": "Anduril Industries",
-      "title": "Senior Project Controls Manager ",
-      "location": "Boston, Massachusetts, United States; McHenry, Mississippi, United States; Washington, District of Columbia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308144007?gh_jid=5308144007",
+      "title": "Senior Product Designer, Mission Autonomy",
+      "location": "Seattle, Washington, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
       "category": "defense_public_safety",
       "level": "experienced",
       "source": "greenhouse",
-      "posted_at": "2026-12-14",
-      "first_seen": "2026-12-12"
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "greenhouse-andurilindustries-5277868007",
@@ -156,6 +132,18 @@
       "source": "greenhouse",
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "greenhouse-andurilindustries-5334658007",
+      "company": "Anduril Industries",
+      "title": "Senior Robotics Software Engineer, Payloads",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334658007?gh_jid=5334658007",
+      "category": "defense_public_safety",
+      "level": "experienced",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "first_seen": "2026-12-22"
     },
     {
       "id": "greenhouse-andurilindustries-5267923007",
@@ -230,18 +218,6 @@
       "first_seen": "2026-12-21"
     },
     {
-      "id": "greenhouse-apptronik-6292105004",
-      "company": "Apptronik",
-      "title": "Staff Mechanical Engineer - Robot Hand Structures Tech Lead",
-      "location": "Sunnyvale, CA",
-      "url": "https://boards.greenhouse.io/apptronik/jobs/6292105004?gh_jid=6292105004",
-      "category": "humanoid_legged",
-      "level": "experienced",
-      "source": "greenhouse",
-      "posted_at": "2026-12-14",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "aggregator-113c239d4550",
       "company": "Amazon",
       "title": "Software Development Engineer \u2013 Early Career - Robotics",
@@ -294,19 +270,6 @@
       "first_seen": "2026-12-21"
     },
     {
-      "id": "aggregator-67ff06391243",
-      "company": "Geek+",
-      "title": "Application Engineer - Robotics Integration",
-      "location": "Alpharetta, GA",
-      "url": "https://geekplus.bamboohr.com/careers/412/",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "aggregator:simplifyjobs-newgrad",
-      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-14",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "aggregator-fe93fea0dbcb",
       "company": "HavocAI",
       "title": "Ground Vehicle Autonomy Integration Engineer",
@@ -331,19 +294,6 @@
       "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "aggregator-743a837303f2",
-      "company": "Savannah River National Laboratory",
-      "title": "Postdoctoral Research Associate - Robotics",
-      "location": "Aiken, SC",
-      "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2265",
-      "category": "manipulation_research",
-      "level": "unspecified",
-      "source": "aggregator:simplifyjobs-newgrad",
-      "source_display": "SimplifyJobs \u00b7 New-Grad-Positions",
-      "posted_at": "2026-12-14",
-      "first_seen": "2026-12-15"
     },
     {
       "id": "greenhouse-skildai-careers-5435633008",
@@ -379,7 +329,7 @@
       "category": "other",
       "level": "experienced",
       "source": "greenhouse",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-22",
       "first_seen": "2026-12-17"
     }
   ]
